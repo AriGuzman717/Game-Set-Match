@@ -1,0 +1,289 @@
+body {
+background-color: #403F2BFF;
+background-size: cover;
+font-family: Abhaya Libre;
+} 
+.slide {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  background: url('Fondodeimagenborrosa.png') no-repeat center center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start; 
+  padding: 40px;
+}
+
+.slide h1 {
+  margin: 0;
+  color: beige;
+}
+.slide p {
+  margin: 0;
+  color: beige !important;
+}
+header { 
+background-color: #403F2BFF;
+} 
+#Game p { 
+font-family: "Abhaya Libre";
+color:black;
+}
+.event-section {
+  background-color: #3b3b2e;  /* fondo verde oscuro */
+  color: beige;
+  padding: 30px;
+}
+
+.event-section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.event-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;  /* dos columnas iguales */
+  border: 1px solid beige;
+  padding: 20px;
+  gap: 20px;
+  align-items: center;
+}
+
+.event-info h3 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.event-info p {
+  margin-bottom: 15px;
+}
+
+.event-btn {
+  background-color: beige;
+  color: #333;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.event-btn:hover {
+  background-color: #d9c9a3;
+}
+
+.event-img img {
+  width: 100%;
+  border-radius: 5px;
+
+}
+#Upcoming-Events h2 {
+    font-family: "Abhaya Libre";
+    color: rgba(229, 225, 201, 1);
+}
+#Upcoming-Events h3 {
+    font-family: "Abhaya Libre";
+    color: rgba(229, 225, 201, 1);
+}
+#Upcoming-Events p {
+    font-family: "Abhaya Libre";
+    color: rgba(229, 225, 201, 1);
+}
+#Latest-Events h2 {
+    font-family: "Abhaya Libre";
+    color: rgba(229, 225, 201, 1);
+}
+#Chapter-one h5 {
+    font-family: "Abhaya Libre";
+    color: rgba(229, 225, 201, 1);
+}
+#Chapter-one h3 {
+    font-family: "Abhaya Libre";
+    color: rgba(229, 225, 201, 1);
+}
+#Chapter-one p {
+    font-family: "Abhaya Libre";
+    color: rgba(229, 225, 201, 1);
+}
+#Chapter-two h5 {
+    font-family: "Abhaya Libre";
+    color: rgba(229, 225, 201, 1);
+}
+#Chapter-two h3 {
+    font-family: "Abhaya Libre";
+    color: rgba(229, 225, 201, 1);
+}
+#Chapter-two p {
+    font-family: "Abhaya Libre";
+    color: rgba(229, 225, 201, 1);
+}
+#Chapter-tree h5 {
+    font-family: "Abhaya Libre";
+    color: rgba(229, 225, 201, 1);
+}
+#Chapter-tree h3 {
+    font-family: "Abhaya Libre";
+    color: rgba(229, 225, 201, 1);
+}
+#Chapter-tree p {
+    font-family: "Abhaya Libre";
+    color: rgba(229, 225, 201, 1);
+}
+#Our-story h2 {
+    font-family: "Abhaya Libre";
+    color: rgba(229, 225, 201, 1);
+}
+#Our-story p {
+    font-family: "Abhaya Libre";
+    color: rgba(229, 225, 201, 1);
+}
+#Game2 {
+    font-family: "Abhaya Libre";
+    color: rgba(229, 225, 201, 1);
+}
+.Mainbar {
+background-color:#403F2BFF;
+color: rgba(229, 225, 201, 1);
+display: flex;
+justify-content: space-between;
+}
+#Game {
+   background-image: url(./Fondodeimagenborrosa.png);
+   background-size: cover;
+   background-position: center center;
+   width: 100%;
+   height: 100vh;
+}
+h1 {
+    font-size: 50px;
+    text-align: bottom;
+}
+header div ul {
+    display: flex;
+    gap: 10px;
+    list-style-type: none;
+}
+header div ul li {
+    color: rgba(229, 225, 201, 1);
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #3d3b2d;
+  padding: 10px 20px;
+}
+
+.logo-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: rgba(229, 225, 201, 1);
+}
+
+.logo {
+  width: 40px;
+  height: auto;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.search-bar {
+  padding: 5px;
+  border-radius: 4px;
+  border: none;
+}
+.nav-links a {
+  color: beige;            
+  text-decoration: none;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  background-color: #d9c9a3;
+  color: #333;
+}
+
+.evento {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    border: 1px solid beige;
+    border-radius: 8px;
+    color: beige;
+    max-width: 900px;
+}
+
+.evento-img {
+    width: 50%;
+    border-radius: 6px;
+    margin-left: 20px;
+}
+
+.evento-info {
+    flex: 1;
+}
+
+.evento-btn {
+    margin-top: 15px; 
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.evento-btn:hover {
+    background-color: #d6d3b2;
+}
+
+.latest-events {
+  padding: 20px;
+  color: beige;
+}
+
+.latest-events h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas iguales */
+  gap: 15px; /* espacio entre tarjetas */
+}
+
+.event-card {
+  background-color: transparent; /* deja el fondo igual */
+  border: 1px solid beige; 
+  padding: 10px;
+}
+
+.event-card img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.event-card h4 {
+  font-size: 0.8rem;
+  margin: 5px 0;
+}
+
+.event-card h3 {
+  font-size: 1.1rem;
+  margin: 5px 0;
+}
+
+.event-card p {
+  font-size: 0.9rem;
+  line-height: 1.4;
+}

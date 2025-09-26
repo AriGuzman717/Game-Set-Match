@@ -1,0 +1,83 @@
+.login-section {
+  display: flex;
+  min-height: 100vh;
+}
+
+.login-image {
+  flex: 1;
+}
+
+.login-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.login-form {
+  flex: 1;
+  background-color: #3a3a29; /* verde oscuro */
+  color: beige;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-form h2 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.social-btn {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+  border: none;
+  background-color: beige;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: left;
+}
+
+.social-btn span {
+  margin-right: 10px;
+}
+
+form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+form label {
+  margin: 10px 0 5px;
+}
+
+form input {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: none;
+  outline: none;
+  background-color: #4a4a37;
+  color: beige;
+}
+
+.submit-btn {
+  padding: 12px;
+  border: none;
+  background-color: beige;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-form a {
+  color: lightblue;
+  text-decoration: none;
+}
+
+.login-form a:hover {
+  text-decoration: underline;
+}
